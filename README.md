@@ -1,5 +1,7 @@
 # mojo-xxhash
 
+> **Moved:** this library now lives in [amarbaro/mojo-libs](https://github.com/amarbaro/mojo-libs/tree/main/libs/xxhash). This repository is read-only; issues and pull requests go there.
+
 <!-- badges -->
 [![ci](https://github.com/amarbaro/mojo-xxhash/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/amarbaro/mojo-xxhash/actions/workflows/ci.yml) [![latest release](https://img.shields.io/github/v/release/amarbaro/mojo-xxhash)](https://github.com/amarbaro/mojo-xxhash/releases/latest) [![license](https://img.shields.io/github/license/amarbaro/mojo-xxhash)](https://github.com/amarbaro/mojo-xxhash/blob/main/LICENSE) [![checks](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/amarbaro/mojo-xxhash/badges/checks.json)](https://github.com/amarbaro/mojo-xxhash/actions/workflows/ci.yml)
 <!-- /badges -->
